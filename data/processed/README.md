@@ -1,10 +1,28 @@
-# Processed Data
+# Task 4 Processed Data
 
-This folder contains cleaned and processed datasets used for:
+## Dataset
+File Name: task4_sample_data.csv
 
-- Statistical Analysis
-- Time Series Forecasting
-- Customer Segmentation
-- Predictive Modeling
+## Description
+This is a sample dataset created for practicing advanced analytics.
 
-Dataset preparation and analysis will be performed during execution.
+## Columns
+- order_id: Unique order number
+- order_date: Date of the order
+- customer_id: Customer identifier
+- advertising: Advertising amount
+- quantity: Products purchased
+- price: Product price
+- sales: Total sales amount
+
+## Usage
+This dataset is used for:
+1. Statistical Analysis
+2. Time Series Analysis
+3. Customer Segmentation
+4. Predictive Modeling
+
+## Data Note
+The dataset contains 24 sample records.
+It is created for learning and demonstration purposes.
+It is not real business or customer data.
