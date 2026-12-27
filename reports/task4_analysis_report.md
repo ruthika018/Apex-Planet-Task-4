@@ -1,40 +1,55 @@
-# Task 4 - Advanced Analytics Report
+# Task 4 - Advanced Analytics and Statistical Modeling
 
 ## 1. Project Overview
-This project focuses on advanced data analytics and statistical modeling.
+This project applies advanced analytics techniques using Python
+and a sample sales dataset.
 
-## 2. Statistical Analysis
-- Mean
-- Median
-- Mode
-- Variance
-- Standard Deviation
-- Confidence Interval
-- Hypothesis Testing
+## 2. Dataset Description
+- File: task4_sample_data.csv
+- Records: 24
+- Data type: Sample sales data
+- Purpose: Learning and demonstration
 
-## 3. Time Series Analysis
+## 3. Statistical Analysis
+- Mean, Median and Mode
+- Variance and Standard Deviation
+- Skewness and Kurtosis
+- 95% Confidence Interval
+- One-Sample T-Test
+
+## 4. Time Series Analysis
 - Monthly Sales Trends
 - Moving Average
 - Time Series Decomposition
-- Stationarity Testing
+- Augmented Dickey-Fuller Test
 - ARIMA Forecasting
+- MAE and RMSE Evaluation
 
-## 4. Customer Segmentation
-- Data Scaling
+## 5. Customer Segmentation
+- StandardScaler
 - K-Means Clustering
 - Silhouette Score
 - PCA Visualization
-- Customer Segment Analysis
 
-## 5. Predictive Modeling
+## 6. Predictive Modeling
 - Linear Regression
 - Decision Tree Regression
-- Model Evaluation
+- R2 Score
+- Mean Absolute Error
+- Root Mean Squared Error
 - Feature Importance
 
-## 6. Results
-Results will be added after executing and validating the Python scripts.
+## 7. Results
+Actual analysis results will be added after
+executing and validating the scripts.
 
-## 7. Conclusion
-This project demonstrates the application of statistical analysis,
-time series analysis, customer segmentation, and predictive modeling.
+## 8. Conclusion
+This project provides practical experience in
+advanced analytics and statistical modeling using Python.
+
+## 9. Project Status
+- Dataset prepared
+- Python scripts prepared
+- Jupyter Notebook prepared
+- Report documentation prepared
+- Execution and testing pending
