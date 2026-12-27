@@ -1,45 +1,27 @@
 import pandas as pd
 import numpy as np
-import matplotlib.pyplot as plt
 
 from statsmodels.tsa.seasonal import seasonal_decompose
 from statsmodels.tsa.stattools import adfuller
 from statsmodels.tsa.arima.model import ARIMA
 from sklearn.metrics import mean_absolute_error, mean_squared_error
 
-# Sample monthly sales data
-sales = [
-    10000, 11000, 12000, 13000, 12500, 14000,
-    15000, 16000, 15500, 17000, 18000, 19000,
-    20000, 21000, 22000, 23000, 22500, 24000,
-    25000, 26000, 25500, 27000, 28000, 29000
-]
+# Load dataset
+df = pd.read_csv("data/processed/task4_sample_data.csv")
 
-dates = pd.date_range(
-    start="2024-01-01",
-    periods=len(sales),
-    freq="MS"
-)
+df["order_date"] = pd.to_datetime(df["order_date"])
+df.set_index("order_date", inplace=True)
 
-df = pd.DataFrame({
-    "date": dates,
-    "sales": sales
-})
-
-df.set_index("date", inplace=True)
-
-# Monthly Sales Trend
-print("Monthly Sales:")
-print(df)
+sales = df["sales"].asfreq("MS")
 
 # Moving Average
-df["moving_average"] = df["sales"].rolling(window=3).mean()
-print("\nMoving Average:")
+df["moving_average"] = sales.rolling(window=3).mean()
+print("Moving Average:")
 print(df["moving_average"])
 
 # Time Series Decomposition
 decomposition = seasonal_decompose(
-    df["sales"],
+    sales,
     model="additive",
     period=12
 )
@@ -48,14 +30,14 @@ print("\nTrend:")
 print(decomposition.trend)
 
 # Stationarity Test
-adf_result = adfuller(df["sales"])
+adf_result = adfuller(sales)
 
 print("\nADF Statistic:", adf_result[0])
 print("P-value:", adf_result[1])
 
 # Train and Test Split
-train = df["sales"][:-3]
-test = df["sales"][-3:]
+train = sales[:-3]
+test = sales[-3:]
 
 # ARIMA Model
 model = ARIMA(train, order=(1, 1, 1))
